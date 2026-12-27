@@ -1,0 +1,21 @@
+/* YouTube */
+html[data-srb="yt"] :is(
+  ytd-reel-shelf-renderer,
+  ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+  ytd-rich-shelf-renderer[is-shorts],
+  ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+  ytd-video-renderer:has(a[href^="/shorts/"]),
+  ytd-compact-video-renderer:has(a[href^="/shorts/"]),
+  grid-shelf-view-model:has(a[href^="/shorts/"]),
+  ytm-shorts-lockup-view-model,
+  ytd-guide-entry-renderer:has(a[title="Shorts"]),
+  ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+  yt-tab-shape[tab-title="Shorts"]
+) { display: none !important; }
+
+/* Instagram */
+html[data-srb="ig"] :is(
+  a[href="/reels/"],
+  a[href*="/reel/"],
+  article:has(a[href*="/reel/"])
+) { display: none !important; }
